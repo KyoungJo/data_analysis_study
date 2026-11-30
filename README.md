@@ -1,7 +1,7 @@
 # Data Analysis Study
 
 Python, NumPy, pandas, SQL을 공부하며 정리한 학습 노트입니다.
-헷갈렸던 개념은 짧은 코드로 직접 확인하고, 실행 결과와 함께 기록합니다.
+헷갈렸던 개념은 짧은 코드로 직접 확인하고, 실행 결과와 함께 기록 예정입니다.
 
 ## Study Notes
 
